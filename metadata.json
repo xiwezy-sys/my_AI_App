@@ -1,0 +1,7 @@
+{
+  "name": "ELPAC Hero: 60 Day Challenge",
+  "description": "A 60-day interactive study companion for 6th graders to master the ELPAC exam via Reading, Writing, Listening, and Speaking exercises powered by AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
